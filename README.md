@@ -12,6 +12,10 @@
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
 
+**[Live demo](https://style-copy-agent.vercel.app)**
+
+<img src="docs/screenshots/dashboard.png" alt="Style Copy Agent dashboard" width="620">
+
 Upload a reference image, describe what you want, and Style Copy Agent generates a brand-new image in the same visual style as your reference — without copying its actual content. Under the hood: a vision model studies the reference image and writes a detailed style description, which is then fed to an image-generation model along with your prompt.
 
 Built as an original full-stack app (FastAPI + React) inspired by an n8n creative-automation workflow, re-architected as a real product where **each user brings and controls their own API key** — no shared or public credentials.
