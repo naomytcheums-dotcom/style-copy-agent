@@ -21,21 +21,10 @@
 }
 
 .wordmark {
-  display: flex;
-  align-items: center;
-  gap: 9px;
   font-weight: 800;
   font-size: 17px;
   color: #241f33;
   text-decoration: none;
-}
-
-.wordmark-dot {
-  width: 14px;
-  height: 14px;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #7c3aed, #c026d3);
-  flex-shrink: 0;
 }
 
 .masthead-tag {

@@ -7,7 +7,6 @@ function Layout({ children }) {
       <header className="masthead">
         <div className="masthead-inner">
           <Link to="/" className="wordmark">
-            <span className="wordmark-dot" />
             Style Copy
           </Link>
           <span className="masthead-tag">Remix any image into a new one, same style</span>
